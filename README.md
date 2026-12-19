@@ -94,7 +94,7 @@ LabMouseBQ/
 
 The dataset will be released through Hugging Face:
 
-**[LabMouseBQ Dataset](https://huggingface.co/datasets/wangbo66/LabMouseBQ-dataset)** *(release pending)*
+**[LabMouseBQ Dataset](https://huggingface.co/datasets/wangbo66/LabMouseBQ)**
 
 The pose-estimation dataset described in the manuscript contains **726 annotated images and 2,178 mouse instances**. Each instance has a bounding box and three anatomical keypoint annotations, with `mouse` as the single detection class. The original annotations also record normal activity, face grooming, and wall rearing.
 
